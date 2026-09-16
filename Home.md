@@ -20,6 +20,5 @@
 ---
 
 ## 🛠️ Быстрые ссылки
-* [📋 Задачи (Issues)](../../issues)
-* [🔀 Пул-реквесты (Pull Requests)](../../pulls)
-* [📂 Исходный код](../../tree/master)
+* [📋 Задачи (Issues)](https://github.com/Frezoo/Sber-Agile-Sliva/issues)
+* [🔀 Пул-реквесты (Pull Requests)](https://github.com/Frezoo/Sber-Agile-Sliva/pulls)
